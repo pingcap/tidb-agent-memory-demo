@@ -19,6 +19,7 @@ of the rows the search returned contains "Oct 12", then states the date and quot
 model reads the row. The TiDB part is real: each message is inserted, TiDB embeds it on insert, and recall
 runs real vector and full-text queries against the table.
 
+
 ## You need
 
 - Python 3.10 or later (3.9 also works)
